@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/gradient_view">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="THE RUNNER 🏃‍♂️"
+        android:textSize="8sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/txtWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔥💪Keep going, you are doing great!📣"
+        android:textSize="15sp"
+        android:textColor="#FFE082"
+        android:layout_marginTop="8dp" />
+    <Button
+        android:id="@+id/btnView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VIEW ALL RUNS🫵"
+        android:layout_marginTop="28dp"
+        android:backgroundTint="#7C4DFF"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CALCULATE TOTAL STEPS🏃‍♀️"
+        android:layout_marginTop="14dp"
+        android:backgroundTint="#FF2E63"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="EXIT APP👋 CHAMP"
+        android:layout_marginTop="14dp"
+        android:backgroundTint="#222222"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
