@@ -24,6 +24,9 @@ To design and develop an android application using Kotlin that demonstrates:
 # Screenshots:
 <img width="945" height="529" alt="RUNNING APP" src="https://github.com/user-attachments/assets/1230cb53-3798-4d1d-8717-f8c7cf5e701c" />
 
+<img width="655" height="442" alt="USE THIS SCREENSHOOT" src="https://github.com/user-attachments/assets/9eb4bfdb-1334-4872-863a-f885a19062e5" />
+
+
 
 # Parallel Array:
 - Four arrays run in one parallel, each with 7 elements.
